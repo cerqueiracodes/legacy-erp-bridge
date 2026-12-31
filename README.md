@@ -22,6 +22,7 @@ O ERP de uma distribuidora de cestas básicas (com vendas porta a porta) opera e
 
 * **Isolamento de credenciais:** Chaves de API, tokens e strings de conexão são mantidos fora do controle de versão (`.gitignore`), utilizando arquivos locais (`application-local.properties` / `.env`).
 * **Acesso mínimo:** Leitura restrita a uma *view* dedicada no SQL Server, evitando exposição de tabelas sensíveis ou permissões de escrita no banco legado.
+* **Controle de acesso:** A interface web exige autenticação com login e senha para que apenas vendedores autorizados consultem os dados.
 
 ---
 
